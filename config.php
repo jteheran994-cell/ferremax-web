@@ -1,5 +1,6 @@
 <?php
 declare(strict_types=1);
+if (session_status() !== PHP_SESSION_ACTIVE) { @session_start(); }
 const MARCA = 'FerreMax';
 const ESLOGAN = 'Ferretería, herramientas y materiales para obra y taller';
 const RIF = 'J-40123456-7';

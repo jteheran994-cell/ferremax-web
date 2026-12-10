@@ -27,6 +27,8 @@ menu_html();
   </div>
 </div></div>
 
+<section style="border-bottom:1px solid rgba(255,255,255,.07)"><div class="contenedor"><div class="marcas"><span>Bosch</span><span>DeWalt</span><span>Makita</span><span>Stanley</span><span>Truper</span><span>3M</span><span>Schneider</span><span>Pavco</span></div></div></section>
+
 <section class="bloque"><div class="contenedor">
   <div class="titulo-seccion"><h2>Categorías</h2><a href="catalogo.php">Ver todas</a></div>
   <div class="rejilla cats">
