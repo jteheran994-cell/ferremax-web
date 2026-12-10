@@ -15,8 +15,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     foreach ($v as $k => $d) { $v[$k] = trim((string)($_POST[$k] ?? $d)); }
     if ($v['nombre'] === '') { $err['nombre'] = 1; }
     if ($v['apellido'] === '') { $err['apellido'] = 1; }
-    if (!preg_match('/^[VEJvej]-?[0-9.]{6,12}$/', $v['doc'])) { $err['doc'] = 1; }
-    if (!preg_match('/^0[0-9]{3}-?[0-9]{7}$/', preg_replace('/\s+/', '', $v['telf']))) { $err['telf'] = 1; }
+    $docL = strtoupper(preg_replace('/[^0-9VEJvej]/', '', $v['doc']));
+    if (!preg_match('/^[VEJ]?[0-9]{6,9}$/', $docL)) { $err['doc'] = 1; }
+    $telfL = preg_replace('/[^0-9]/', '', $v['telf']);
+    if (!preg_match('/^0[0-9]{9,10}$/', $telfL)) { $err['telf'] = 1; }
     if (!filter_var($v['correo'], FILTER_VALIDATE_EMAIL)) { $err['correo'] = 1; }
     if ($v['entrega'] === 'delivery') {
         if ($v['estado'] === '') { $err['estado'] = 1; }
