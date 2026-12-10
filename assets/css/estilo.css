@@ -29,7 +29,7 @@ h1,h2,h3{font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-weig
 .nav a{color:#a9b8ad;font-size:13px;padding:12px 13px;white-space:nowrap;font-weight:600;border-bottom:2px solid transparent}
 .nav a:hover{color:#fff;border-bottom-color:var(--oro)}
 .hero{position:relative;overflow:hidden;border-bottom:1px solid rgba(255,255,255,.07)}
-.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 420px at 78% 30%,rgba(47,158,95,.35),transparent 65%),radial-gradient(600px 400px at 20% 90%,rgba(216,196,143,.14),transparent 60%),linear-gradient(160deg,#0a110d,#0d1712 55%,#0a0f0c)}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(160deg,rgba(7,11,8,.95),rgba(7,11,8,.66) 48%,rgba(7,11,8,.95)),url(../img/hero.jpg) center/cover no-repeat}
 .hero .contenedor{position:relative;padding:74px 22px 66px;display:grid;grid-template-columns:1.2fr .8fr;gap:38px;align-items:center}
 .hero h1{font-size:46px;line-height:1.08;margin:0 0 16px;letter-spacing:-1.4px}
 .hero p{margin:0 0 26px;color:#b3c3b7;font-size:16px;max-width:520px}
