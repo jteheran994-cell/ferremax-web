@@ -7,6 +7,6 @@ function cabecera_html(string $titulo, string $desc = ''): void {
     echo '<meta name="description" content="' . e($d) . '">';
     echo '<meta name="theme-color" content="#0b100d">';
     echo '<link rel="icon" type="image/png" href="assets/img/favicon.png">';
-    echo '<link rel="stylesheet" href="assets/css/estilo.css">';
+    echo '<link rel="stylesheet" href="assets/css/estilo.css?v=' . @filemtime(__DIR__ . '/../assets/css/estilo.css') . '">';
     echo '</head><body>';
 }
