@@ -1,4 +1,5 @@
 <?php
+require_once __DIR__ . '/footer.php';
 function menu_html(): void {
 ?>
 <div class="topbar"><div class="contenedor">
