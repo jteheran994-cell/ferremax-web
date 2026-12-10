@@ -28,9 +28,10 @@ function pie_html(): void {
   </div>
   <div class="pie-inf">
     <div>© <?php echo date('Y'); ?> <?php echo MARCA; ?>. Todos los derechos reservados. RIF <?php echo RIF; ?>.</div>
-    <div class="pagos"><span>Pago Móvil</span><span>Transferencia</span><span>Zelle</span><span>Tarjeta</span><span>Efectivo</span></div>
+    <div class="redes"><a href="https://www.instagram.com/ferremax.ve" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/ferremaxve" target="_blank" rel="noopener">Facebook</a><a href="https://x.com/ferremax_ve" target="_blank" rel="noopener">X</a><a href="https://www.tiktok.com/@ferremax.ve" target="_blank" rel="noopener">TikTok</a></div><div class="pagos"><span>Pago Móvil</span><span>Transferencia</span><span>Zelle</span><span>Tarjeta</span><span>Efectivo</span></div>
   </div>
 </div>
+<a class="wa" href="https://wa.me/584125551234" target="_blank" rel="noopener">WhatsApp <?php echo WHATS; ?></a>
 </footer>
 <script src="assets/js/tienda.js"></script>
 </body></html>
